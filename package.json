@@ -1,0 +1,27 @@
+{
+  "name": "luni.me",
+  "version": "1.0.0",
+  "description": "Code for https://luni.me",
+  "homepage": "https://github.com/LuniZunie/luni.me#readme",
+  "bugs": {
+    "url": "https://github.com/LuniZunie/luni.me/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LuniZunie/luni.me.git"
+  },
+  "license": "GPL-3.0",
+  "author": "LuniZunie",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env server/server.js",
+    "mc-init": "node --env-file=minecraft/.env minecraft/scripts/init.js --accept-eula",
+    "mc-update": "node --env-file=minecraft/.env minecraft/scripts/update.js",
+    "mc-start": "node --env-file=minecraft/.env minecraft/scripts/start.js",
+    "mc-rcon": "node --env-file=minecraft/.env minecraft/scripts/rcon.js"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}
